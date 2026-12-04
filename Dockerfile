@@ -7,7 +7,7 @@
 # - corepack は同梱されていないため pnpm は npm 経由で直接インストールする
 # - multi-arch index ダイジェスト固定: amd64 / arm64 を同一参照で提供
 ###############################################################################
-FROM registry.access.redhat.com/hi/nodejs:26-builder@sha256:4440ecd025e41456e81c5ce5a092ed9ac751b0adb0687a09df56afc54c36c58e AS base
+FROM registry.access.redhat.com/hi/nodejs:26-builder@sha256:d25ba13ef6e7d92de8dcfe0e91ada05b6e1ddc9490f6e1b2daa87b21688dbf58 AS base
 
 USER root
 
