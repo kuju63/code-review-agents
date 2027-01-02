@@ -283,7 +283,7 @@ importers:
         version: 1.123.0(react-dom@19.3.1(react@19.3.1))(react-is@18.3.1)(react@19.3.1)(sass@2.3.0)
       '@tanstack/markdown':
         specifier: ^1.0.0
-        version: 1.2.4(react@19.3.1)
+        version: 1.2.5(react@19.3.1)
       '@tanstack/react-form':
         specifier: ^1.33.5
         version: 1.33.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1795,8 +1795,8 @@ packages:
     resolution: {integrity: sha512-2OhfbIrTd4op25wMunjAIqdBpTzcI5aBMy95x+5XdRJdtqKcP2/M/A0ODKmcfCz7GriNsOX24UYt2zK3qJY+0A==}
     engines: {node: '>=20.19'}
 
-  '@tanstack/markdown@1.2.4':
-    resolution: {integrity: sha512-Mx/wgSU0ozOcPeC0j3qcFRDAwbAau9FqaGv2SJPGh0JtQeDpcekzQj+bLpP8lm5cQDtOzL6g4T1ndsdN+zdwZQ==}
+  '@tanstack/markdown@1.2.5':
+    resolution: {integrity: sha512-bxNRFEMIllUtlMBzoNNipmYuixwY8aYl6tHPQOIPpyHyX81Elsu+0yOcwwEPWk1O2NjIVXWgEu5NCLb339a2lg==}
     peerDependencies:
       octane: '>=0.1.12'
       react: '>=18'
@@ -4501,7 +4501,7 @@ snapshots:
 
   '@tanstack/history@1.162.6': {}
 
-  '@tanstack/markdown@1.2.4(react@19.3.1)':
+  '@tanstack/markdown@1.2.5(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
 
